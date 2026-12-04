@@ -52,8 +52,8 @@ Clients that cannot sign in (scripts, servers) can use a personal API key instea
 
 ### What a connected assistant can do
 
-- Add and edit properties, contacts and transactions; import payout files; recategorize in bulk; restore deleted transactions.
-- Run any report, create and edit saved reports with a letter to investors, refresh their numbers, and export PDFs.
+- Add and edit properties, contacts and transactions; import payout files; read any spreadsheet (Excel, Google Sheets export) the person gives it and add the rows in bulk; recategorize in bulk; restore deleted transactions.
+- Run any report, create and edit saved reports with a letter to investors and chart tiles (revenue, expenses, NOI, cash flow, margin, distributions, reserves), refresh their numbers, and export PDFs.
 - Share a report as a link (read and write access only), change or revoke links, and see when they were opened.
 - Manage ownership shares, payouts and distribution schedules, rules, tags and scheduled reports.
 
@@ -61,8 +61,9 @@ It cannot see or change billing, passwords, team members or API keys, and it can
 
 ### Example requests
 
+- "Read expenses.xlsx on my desktop and add it to Casa Azul." (Claude Code or Claude Desktop with file access; on claude.ai or ChatGPT, attach the file to the chat.)
 - "Import this Airbnb payout CSV into Casa Azul."
-- "Build March's owner statement for Casa Azul with a short note to Sarah and share it with a password."
+- "Build March's owner statement for Casa Azul with revenue and cash flow charts, a short note to Sarah, and share it with a password."
 - "Duplicate last month's Beach House statement for this month, refresh the numbers and give me the new link."
 - "Which share links are still active and who opened them?"
 
