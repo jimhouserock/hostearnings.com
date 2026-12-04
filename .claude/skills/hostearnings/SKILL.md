@@ -56,8 +56,10 @@ Clients that cannot sign in (scripts, servers) can use a personal API key instea
 - Run any report, create and edit saved reports with a letter to investors and chart tiles (revenue, expenses, NOI, cash flow, margin, distributions, reserves), refresh their numbers, and export PDFs.
 - Share a report as a link (read and write access only), change or revoke links, and see when they were opened.
 - Manage ownership shares, payouts and distribution schedules, rules, tags and scheduled reports.
+- Delete records safely: every delete goes to the recycle bin and can be restored for 30 days (a deleted property comes back with its transactions). Delete and restore transactions in bulk.
+- Export transactions and reports as CSV, read per-property profit and loss, read investor comments on shared reports and reply as the host.
 
-It cannot see or change billing, passwords, team members or API keys, and it cannot permanently delete records.
+It cannot see or change billing, passwords, team members or API keys, and it cannot permanently delete anything: only the recycle bin's 30-day expiry does that.
 
 ### Example requests
 
