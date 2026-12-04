@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hostearnings": {
+      "type": "http",
+      "url": "https://hostearnings.com/mcp"
+    }
+  }
+}
